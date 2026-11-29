@@ -1,0 +1,4 @@
+model,ROUGE-L,Semantic sim,Routing accuracy,Chinese-char glitch rate,Garbage rate (sem<0.2),Avg words
+Base (batched),0.129,0.522,0.44,0.09,0.05,51.91
+"Tuned v2 (batched, old)",0.583,0.729,0.57,0.12,0.06,29.13
+"Tuned v2 (bs=1, new)",0.688,0.808,0.63,0.0,0.03,30.19

@@ -1,0 +1,4 @@
+method,P@5,Hit@5,MRR@5
+TF-IDF baseline,0.7448,0.935,0.8635
+Word2Vec avg + cosine (ours),0.8106,0.947,0.8879
+Top2Vec (MiniLM),0.9086,0.977,0.9536

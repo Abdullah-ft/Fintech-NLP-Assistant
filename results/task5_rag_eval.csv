@@ -1,0 +1,5 @@
+mode,ROUGE-L,Semantic sim,Routing accuracy,Garbage rate (sem<0.2),Chinese-char rate,Avg words,LLM answers kept
+LLM-only (fine-tuned),0.688,0.808,0.63,0.03,0.0,30.19,
+RAG (policy in prompt),0.562,0.758,0.61,0.02,0.02,29.03,
+Retrieval-only (policy text),0.951,0.973,0.93,0.0,0.0,29.67,
+Hybrid (LLM checked by retrieval),0.941,0.966,0.94,0.0,0.0,29.78,0.63

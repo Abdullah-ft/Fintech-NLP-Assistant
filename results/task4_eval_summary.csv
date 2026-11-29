@@ -1,0 +1,3 @@
+model,ROUGE-L,Semantic sim,Routing accuracy,Chinese-char glitch rate,Avg words,Win rate vs base (semantic)
+Base model,0.129,0.522,0.44,0.09,51.91,
+Fine-tuned (QLoRA v2),0.583,0.729,0.57,0.12,29.13,0.73
