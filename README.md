@@ -61,10 +61,10 @@ fintech-nlp-assistant/
 ├── notebooks/                     ← run these in Google Colab, in order
 │   ├── Task1_Preprocessing.ipynb
 │   ├── Task2_Word2Vec.ipynb
-│   ├── Task3_Semantic_Search_v2.ipynb
-│   ├── Task4_Unsloth_FineTuning_v2.ipynb
+│   ├── Task3_Semantic_Search.ipynb
+│   ├── Task4_Unsloth_FineTuning.ipynb
 │   ├── Task4b_Eval_Fix_bs1.ipynb
-│   └── Task5_App_and_RAG_v2.ipynb
+│   └── Task5_App_and_RAG.ipynb
 ├── app/                           ← the working application
 │   ├── app.py                     ← Gradio user interface
 │   ├── rag_core.py                ← search + LLM logic
