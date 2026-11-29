@@ -2,7 +2,7 @@
 
 An end-to-end NLP project: clean banking support text ➜ train word embeddings from scratch ➜ build semantic search ➜ fine-tune a small LLM ➜ combine everything in a working chat app.
 
-👤 **Author:** `<YOUR NAME>`  |  📅 **Built:** November 2026  |  🐍 **Python / Google Colab (free T4 GPU)**
+👤 **Author:** `Abdullah Khan`  |  📅 **Built:** November 2026  |  🐍 **Python / Google Colab (free T4 GPU)**
 
 > ⚠️ **Important:** the support answers the assistant gives describe a **fictional fintech app** (invented fees, timings, app menus). They are synthetic demo data, **not real banking advice**.
 
